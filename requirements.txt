@@ -1,0 +1,21 @@
+# Tested with Python 3.8 (core experiments run on CPU).
+# Core scientific packages below are left unpinned because exact minor versions
+# are not strictly required beyond Python 3.8 compatibility.
+numpy
+scipy
+scikit-learn
+pandas
+torch  # CPU build is sufficient for experiments/ (alpha-TIM, TransCLIP-FS)
+
+# Pinned quantification verification dependencies (used in experiments/run_followups.py)
+quapy==0.2.4
+quadprog==0.1.14
+
+# Optional: GPU feature extraction (features/extract_dinov2_clip.py, features/extract_biomedclip_and_text.py)
+# Unpinned; install versions compatible with your PyTorch/CUDA setup.
+transformers
+open_clip_torch
+Pillow
+
+# Optional: running unit tests
+pytest
